@@ -1,0 +1,14 @@
+{
+  "name": "ojo",
+  "version": "1.0.0",
+  "description": "Ojo: paste a suspicious message and see which parts look like a scam, in Spanish or English. Runs entirely in the browser.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ojo: Is it a scam?</title>
+<meta name="claude:search" content="Ojo is a scam-message checker for Spanish-speaking families. You paste a text or WhatsApp message and it highlights the risky phrases like a marker, explains each one in plain Spanish or English, and gives one clear next step. It looks like a chat bubble marked up with yellow and pink highlighter under a caution-yellow title band. Also known as a phishing or smishing explainer.">
+<meta name="description" content="Paste a suspicious message and Ojo shows which parts look like a scam and what to do before you reply, in English or Spanish. Everything is checked on your device.">
+<style>
+/*@@FONTS@@*/
+/*@@STYLES@@*/
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="bar">
+      <p class="brand">
+        <svg viewBox="0 0 44 28" aria-hidden="true"><path d="M2 14C8 4.5 15 1.5 22 1.5S36 4.5 42 14c-6 9.5-13 12.5-20 12.5S8 23.5 2 14Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="22" cy="14" r="7" fill="currentColor"/><circle cx="24.5" cy="11.5" r="2.2" fill="var(--band)"/></svg>
+        <span>Ojo <small data-t="brandTag">is it a scam?</small></span>
+      </p>
+      <div class="prefs">
+        <div class="seg" role="group" data-ta="langGroup" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true" lang="en">English</button>
+          <button type="button" data-lang="es" aria-pressed="false" lang="es">Español</button>
+        </div>
+        <button type="button" class="pill" id="bigText" aria-pressed="false" data-t="bigText">Larger text</button>
+      </div>
+    </div>
+    <h1 data-t="h1">Got a strange message?</h1>
+    <p class="lede" data-t="lede">Paste it here. We’ll show you which parts look like a scam and what to do before you reply.</p>
+  </div>
+</header>
+
+<main>
+  <div class="wrap grid">
+    <section class="input">
+      <form id="form" novalidate>
+        <label for="msg" data-t="label">The message you got</label>
+        <p class="hint" id="msgHint" data-t="hint">Press and hold the message, tap Copy, then paste it here.</p>
+        <textarea id="msg" rows="7" maxlength="5000" autocomplete="off" spellcheck="false" aria-describedby="msgHint formError"></textarea>
+        <p id="formError" class="error" role="alert" hidden></p>
+        <div class="actions">
+          <button type="submit" class="primary" data-t="check">Check message</button>
+          <button type="button" class="ghost" id="clear" data-t="clear">Clear</button>
+        </div>
+      </form>
+      <p class="privacy">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3.5" y="8.5" width="13" height="10" rx="2" fill="currentColor"/><path d="M6.5 8.5V6a3.5 3.5 0 0 1 7 0v2.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <span data-t="privacy">Your message is checked on this device. It isn’t sent anywhere or saved.</span>
+      </p>
+      <div class="examples">
+        <p data-t="examplesLead">Want to try it first? Use a sample message:</p>
+        <div class="chips" id="examples"></div>
+      </div>
+    </section>
+
+    <section class="result" id="result" tabindex="-1" aria-live="polite"></section>
+  </div>
+</main>
+
+<section class="help">
+  <div class="wrap two">
+    <details id="already">
+      <summary data-t="alreadyTitle">Already replied or sent money?</summary>
+      <div data-th="alreadyBody"></div>
+    </details>
+    <details id="limits">
+      <summary data-t="limitsTitle">What Ojo can’t do</summary>
+      <div data-th="limitsBody"></div>
+    </details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p data-t="foot1">Ojo gives guidance, not guarantees. If you’re unsure, ask someone you trust.</p>
+    <p data-t="foot2">Made for SafeSpace Hacks 2026. Works offline once it’s open.</p>
+  </div>
+</footer>
+
+<script>
+/*@@DETECTOR@@*/
+</script>
+<script>
+/*@@EXAMPLES@@*/
+</script>
+<script>
+/*@@APP@@*/
+</script>
+</body>
+</html>
